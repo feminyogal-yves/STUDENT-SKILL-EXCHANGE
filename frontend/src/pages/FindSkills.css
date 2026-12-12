@@ -1,0 +1,256 @@
+.find-skills-page {
+    padding: 30px;
+    color: #1F150C;
+}
+
+.find-skills-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.find-skills-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.find-skills-header p {
+    color: #81766B;
+    font-size: 14px;
+}
+
+.skills-count {
+    background: #EFE9E3;
+    padding: 15px 22px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.skills-count span {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.skills-count small {
+    color: #81766B;
+}
+
+.find-skills-filters {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.skill-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border: 1px solid #D9CFC7;
+    border-radius: 10px;
+    padding: 0 15px;
+}
+
+.skill-search span {
+    font-size: 22px;
+    color: #81766B;
+}
+
+.skill-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 14px 0;
+    font-size: 14px;
+}
+
+.find-skills-filters select {
+    min-width: 190px;
+    padding: 12px;
+    border: 1px solid #D9CFC7;
+    border-radius: 10px;
+    background: white;
+    color: #1F150C;
+    outline: none;
+}
+
+.find-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 22px;
+}
+
+.find-skill-card {
+    background: white;
+    border: 1px solid #E7DED6;
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 3px 12px rgba(31, 21, 12, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.find-skill-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(31, 21, 12, 0.08);
+}
+
+.find-skill-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.skill-category,
+.skill-type {
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.skill-category {
+    background: #EFE9E3;
+    color: #412D15;
+}
+
+.skill-type {
+    background: #F3F0EB;
+    color: #75634F;
+}
+
+.find-skill-card h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.skill-description {
+    color: #81766B;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+}
+
+.skill-proficiency {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    margin-top: 10px;
+    border-bottom: 1px solid #EFE9E3;
+    font-size: 13px;
+}
+
+.skill-proficiency span {
+    color: #81766B;
+}
+
+.skill-student {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.student-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #EFE9E3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #412D15;
+}
+
+.skill-student strong,
+.skill-student small {
+    display: block;
+}
+
+.skill-student strong {
+    font-size: 13px;
+}
+
+.skill-student small {
+    color: #81766B;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.view-skill-button {
+    width: 100%;
+    padding: 12px;
+    background: #412D15;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background 0.2s ease;
+}
+
+.view-skill-button:hover {
+    background: #604629;
+}
+
+.find-skills-empty,
+.find-skills-message {
+    text-align: center;
+    padding: 65px 20px;
+    background: white;
+    border: 1px solid #E7DED6;
+    border-radius: 14px;
+}
+
+.empty-icon {
+    font-size: 38px;
+    color: #C9B59C;
+    margin-bottom: 15px;
+}
+
+.find-skills-empty h3 {
+    margin-bottom: 10px;
+}
+
+.find-skills-empty p {
+    color: #81766B;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.find-skills-empty button,
+.find-skills-message button {
+    padding: 11px 20px;
+    background: #412D15;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.find-skills-message.error {
+    color: #A33A32;
+}
+
+@media (max-width: 650px) {
+    .find-skills-page {
+        padding: 18px;
+    }
+
+    .find-skills-header {
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .find-skills-filters {
+        flex-direction: column;
+    }
+
+    .find-skills-filters select {
+        width: 100%;
+    }
+}

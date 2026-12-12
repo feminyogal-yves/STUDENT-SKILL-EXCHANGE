@@ -1,0 +1,343 @@
+.exchange-page {
+    padding: 30px;
+    color: #1F150C;
+}
+
+.exchange-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.exchange-header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.exchange-header p {
+    color: #81766B;
+    font-size: 14px;
+}
+
+.new-exchange-button,
+.modal-submit {
+    background: #412D15;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+.exchange-tabs {
+    display: flex;
+    gap: 25px;
+    border-bottom: 1px solid #D9CFC7;
+    margin-bottom: 25px;
+}
+
+.exchange-tabs button {
+    background: none;
+    border: none;
+    padding: 14px 5px;
+    color: #81766B;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+}
+
+.exchange-tabs button.active {
+    color: #412D15;
+    border-bottom-color: #412D15;
+    font-weight: 600;
+}
+
+.exchange-tabs span {
+    margin-left: 8px;
+    background: #EFE9E3;
+    padding: 3px 8px;
+    border-radius: 20px;
+}
+
+.exchange-list {
+    display: grid;
+    gap: 18px;
+}
+
+.exchange-card {
+    background: white;
+    border: 1px solid #E7DED6;
+    border-radius: 13px;
+    padding: 22px;
+}
+
+.exchange-card-header,
+.exchange-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.exchange-card-header h3 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.exchange-card-header small,
+.exchange-card-footer small {
+    color: #81766B;
+    font-size: 12px;
+}
+
+.exchange-status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    text-transform: capitalize;
+}
+
+.exchange-status.pending {
+    background: #F5EFE3;
+    color: #80602E;
+}
+
+.exchange-status.accepted {
+    background: #E7F2E8;
+    color: #397345;
+}
+
+.exchange-status.rejected,
+.exchange-status.cancelled {
+    background: #F8E9E7;
+    color: #A33A32;
+}
+
+.exchange-skills {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #F9F8F6;
+    padding: 18px;
+    border-radius: 10px;
+    margin: 20px 0;
+}
+
+.exchange-skills div {
+    flex: 1;
+}
+
+.exchange-skills small,
+.exchange-skills strong {
+    display: block;
+}
+
+.exchange-skills small,
+.exchange-message small {
+    color: #81766B;
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.exchange-skills strong {
+    font-size: 14px;
+}
+
+.exchange-arrow {
+    font-size: 22px;
+    color: #C9B59C;
+}
+
+.exchange-message {
+    padding: 12px 0;
+    border-bottom: 1px solid #EFE9E3;
+}
+
+.exchange-message p {
+    font-size: 13px;
+    color: #66594C;
+    margin-top: 5px;
+    line-height: 1.5;
+}
+
+.exchange-card-footer {
+    margin-top: 18px;
+}
+
+.exchange-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.exchange-actions button {
+    border: none;
+    padding: 9px 15px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.accept-button {
+    background: #412D15;
+    color: white;
+}
+
+.reject-button,
+.cancel-button {
+    background: #EFE9E3;
+    color: #412D15;
+}
+
+.exchange-empty {
+    background: white;
+    border: 1px solid #E7DED6;
+    border-radius: 13px;
+    padding: 65px 20px;
+    text-align: center;
+}
+
+.exchange-empty-icon {
+    font-size: 38px;
+    color: #C9B59C;
+    margin-bottom: 15px;
+}
+
+.exchange-empty h3 {
+    margin-bottom: 10px;
+}
+
+.exchange-empty p {
+    font-size: 13px;
+    color: #81766B;
+}
+
+.exchange-alert {
+    padding: 13px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.exchange-alert.error {
+    background: #F8E9E7;
+    color: #A33A32;
+}
+
+.exchange-alert.success {
+    background: #E7F2E8;
+    color: #397345;
+}
+
+.exchange-loading {
+    text-align: center;
+    padding: 60px;
+}
+
+.exchange-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(31, 21, 12, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 1000;
+}
+
+.exchange-modal {
+    background: white;
+    width: 100%;
+    max-width: 520px;
+    padding: 28px;
+    border-radius: 15px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.exchange-modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.exchange-modal-header h2 {
+    font-size: 21px;
+    margin-bottom: 7px;
+}
+
+.exchange-modal-header p {
+    font-size: 12px;
+    color: #81766B;
+}
+
+.modal-close {
+    background: none;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+    color: #81766B;
+}
+
+.exchange-modal form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 17px 0 8px;
+}
+
+.exchange-modal form select,
+.exchange-modal form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D9CFC7;
+    border-radius: 8px;
+    font-family: inherit;
+    outline: none;
+    background: white;
+    color: #1F150C;
+}
+
+.exchange-modal form textarea {
+    resize: vertical;
+}
+
+.exchange-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.modal-cancel {
+    padding: 11px 18px;
+    border: none;
+    background: #EFE9E3;
+    color: #412D15;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .exchange-page {
+        padding: 18px;
+    }
+
+    .exchange-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .exchange-skills {
+        gap: 10px;
+    }
+
+    .exchange-card-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .exchange-modal {
+        padding: 20px;
+    }
+}
